@@ -1,6 +1,6 @@
 h1. PAM-PKCS#11 Login Tools
 
-!attachments/wiki/pam_pkcs11/pam-pkcs11.png(pam_pkcs11)!
+!img/pam-pkcs11.png(pam_pkcs11)!
 
 h2. Description
 
