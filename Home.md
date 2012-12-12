@@ -1,1 +1,0 @@
-Welcome to the pam_pkcs11 wiki!
