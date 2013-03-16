@@ -1,7 +1,5 @@
 h1. PAM-PKCS#11 Login Tools
 
-!img/pam-pkcs11.png(pam_pkcs11)!
-
 h2. Description
 
 This Linux-PAM login module allows a X.509 certificate based user login. The certificate and its dedicated private key are thereby accessed by means of an appropriate PKCS #11 module. For the verification of the users' certificates, locally stored CA certificates as well as either online or locally accessible CRLs are used.
@@ -41,10 +39,6 @@ h2. License
  * Copyright © 2003-2004 Mario Strasser <mast@gmx.net>
  * Copyright © 2005 Juan Antonio Martinez <jonsito@teleline.es>
  * Copyright © 2005-2012 Ludovic Rousseau <ludovic.rousseau@free.fr>
-<pre><code>#!html
-<a href="http://flattr.com/thing/77314/PAM-PKCS11" target="_blank">
-<img src="http://api.flattr.com/button/flattr-badge-large.png" alt="Flattr this" title="Flattr this" border="0" /></a>
-</code></pre>
 
 This library is free software; you can redistribute it and/or modify it under the terms of the GNU Lesser General Public License as published by the Free Software Foundation; either version 2.1 of the License, or (at your option) any later version.
 
@@ -54,16 +48,9 @@ You should have received a copy of the GNU Lesser General Public License along w
 
 h2. Download
 
-  * "pam_pkcs11-0.6.8.tar.gz ":https://www.opensc-project.org/svnp/files/trunk/pam_pkcs11/pam_pkcs11-0.6.8.tar.gz (1059 Kbyte, "md5sum -b" hash: 5ca42826b60ffcb574cc16b965f56b00)
-  * Older versions, and beta releases are available "http://www.opensc-project.org/files/pam_pkcs11":http://www.opensc-project.org/files/pam_pkcs11
+  * "pam_pkcs11-0.6.8.tar.gz":http://sourceforge.net/projects/opensc/files/pam_pkcs11/ (1059 Kbyte, "md5sum -b" hash: 5ca42826b60ffcb574cc16b965f56b00)
 
 [[RPM packages|pam_pkcs11/packages]] are available for RedHat/Fedora Distributions, and may not properly install in other distributions.
-
- * Browse subversion repository: "https://www.opensc-project.org/pam_pkcs11/browser/trunk":https://www.opensc-project.org/pam_pkcs11/browser/trunk
-
- * Get the current subversion version:
-<pre><code>svn co https://www.opensc-project.org/svnp/pam_pkcs11/trunk
-</code></pre>
 
 h2. Installation
 
