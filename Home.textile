@@ -48,7 +48,7 @@ You should have received a copy of the GNU Lesser General Public License along w
 
 h2. Download
 
-  * "pam_pkcs11-0.6.8.tar.gz":http://sourceforge.net/projects/opensc/files/pam_pkcs11/ (1059 Kbyte, "md5sum -b" hash: 5ca42826b60ffcb574cc16b965f56b00)
+  * "pam_pkcs11-0.6.9.tar.gz":http://sourceforge.net/projects/opensc/files/pam_pkcs11/
 
 [[RPM packages|pam_pkcs11/packages]] are available for RedHat/Fedora Distributions, and may not properly install in other distributions.
 
