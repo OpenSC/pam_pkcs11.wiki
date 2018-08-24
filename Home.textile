@@ -9,12 +9,12 @@ Detailed information about the Linux-PAM system can be found in "The Linux-PAM S
 PAM-PKCS#11 package provides:
 
   * A PAM module able to:   
-    * Use certificates to get user credentials
-    * Deduce a login based on provided certificate 
+    ** Use certificates to get user credentials
+    ** Deduce a login based on provided certificate 
   * Several tools:   
-    * Standalone cert-to-login finder tool
-    * Certificate contents viewer
-    * Card Event status monitor, to trigger actions on card insert/removal
+    ** Standalone cert-to-login finder tool
+    ** Certificate contents viewer
+    ** Card Event status monitor, to trigger actions on card insert/removal
 
 You can read the online "PAM-PKCS#11 User Manual":http://opensc.github.io/pam_pkcs11/doc/pam_pkcs11.html to know how to install, configure and use this software.
 
